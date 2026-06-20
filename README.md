@@ -9,7 +9,7 @@
 - Contar con un navegador web.
 - Utilizar herramientas de codigo abierto en linea.
 
-(https://www.onlinegdb.com/online_java_compiler)
+([https://www.jdoodle.com/online-java-compiler](https://www.jdoodle.com/online-java-compiler))
 
 ---
 
